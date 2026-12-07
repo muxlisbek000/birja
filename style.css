@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+    text-decoration: none;
+    color: white;
+}
+.container{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.526)), url(bg.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    padding: 30px ;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav .logo img{
+    width: 50px;
+}
+.nav .logo b{
+   font-size: 25px;
+}
+.link{
+    display: flex;
+    gap: 70px;
+    align-items: center;
+}
+.link .btn{
+    background-color: goldenrod;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+.link a{
+        position: relative;
+        overflow: hidden;
+        font-size: 20px;
+}
+.link a::after{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: goldenrod;
+    position: absolute;
+    bottom: 0;
+    left: -100%;
+    transition: 0.5s;
+}
+.link a:hover::after{
+    left: 0;
+}
+/* -------------------------MAIN-------------------- -------*/
+.main{
+    margin-top: 130px;
+    display: flex;
+}
+.main-1{
+    width: 50%;
+    padding:0 0 30px;
+}
+.main-1 h1{
+    font-size: 70px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+}
+.main-1 p{
+    margin: 20px 0;
+    font-size: 16px;
+}
+.main-1 a{
+    background-color: goldenrod;
+    padding: 10px 25px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 20px;
+}
+.main-2{
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+    align-items: center
+}
+.main-2 a{
+    background-color: rgba(220, 220, 220, 0.514);
+    padding: 50px;
+    border-radius: 20px;
+    transition: 1s;
+}
+.main-2 a:hover{
+    transform: translateY(-50px);
+}
+.action{
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    gap: 50px;
+}
+.card h1{
+    color: black;
+    display: inline;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.card p{
+    color: black;
+    display: inline;
+    margin-left: 10px;
+}
+.card{
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: white;
+    padding: 5px 15px;
+    display: flex;
+}
+.card i{
+    color: black;
+    font-size: 50px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+.card button{
+    color: black;
+    padding: 5px 5px;
+    border-radius: 10px;
+    margin-top: 15px;
+    width: 100px;
+    border: none;
+    box-shadow: 1px 1px 1px black;
+}
+.act{
+    display: flex;
+    flex-direction: column;
+}
+/* --------------------------------SECTION------------------------- */
+section{
+    background-color: gainsboro;
+    height: 100vh;
+    padding: 180px 150px 0;
+}
+section h1{
+    margin-bottom: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-size: 50px;
+    font-weight: 500;
+}
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+}
+.cards .cardd{
+    background-color: silver;
+    height: 70%;
+    width: 30%;
+    position: relative;
+    border-radius: 20px ;
+}
+.cardd > img{
+    width: 100%;
+    height: 50%;
+    border-radius: 20px 20px 0 0;
+}
+.cardd span{
+    background-color: darkslategray;
+    padding: 20px;
+    position: absolute;
+    border-radius: 50%;
+    top: 46%;
+    right: 30px;
+}
+.c-text{
+    padding: 20px;
+}
+.cardd h4{
+    margin: 20px 0;
+    font-size: 20px;
+    color: black;
+}
+.cardd p{
+    margin: 10px 0;
+    color: black;
+}
+.cardd a{
+    background-color: goldenrod;
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    margin-top: 10px;
+    display: inline-block;
+}
+/* -------------------------FOOTER--------------------- */
+footer{
+    height: 50vh;
+    margin-top: 120px;
+    padding: 0px 170px;
+    display: flex;
+}
+.foot-1{
+    width: 50%;
+}
+.foot-1 h2, .foot-1 p{
+    margin: 12px 0;
+    color: black;
+}
+.foot-boxs{
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+.foot-box {
+ text-align: center;
+}
+.foot-box img{
+    background-color: cadetblue;
+    padding: 15px;
+    border-radius: 50%;
+    width: 70px;
+}
+.foot-box h4, .foot-box p{
+    color: black;
+}
+.foot-2{
+    width: 50%;
+    background-color: rgb(49, 49, 142);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.foot-2 h1{
+    font-size: 50px;
+}
+.foot-2 input{
+    font-size: 22px;
+}
+.foot-2 .inp{
+    padding: 5px 5px;
+}
